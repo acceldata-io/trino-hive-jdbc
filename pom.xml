@@ -71,7 +71,7 @@
 
     <dependencies>
 
-        <!-- pin jackson trio to upper bound required by ODP Hive (jackson 2.21.4 via OSV-38535) -->
+        <!-- pin jackson trio to the ODP Hive jackson-bom (2.21.8; annotations stay at 2.21) -->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-annotations</artifactId>
@@ -81,13 +81,13 @@
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-core</artifactId>
-            <version>2.21.4</version>
+            <version>2.21.8</version>
         </dependency>
 
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
-            <version>2.21.4</version>
+            <version>2.21.8</version>
         </dependency>
 
         <dependency>
